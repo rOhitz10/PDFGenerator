@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-vigoviaPurple: #2D0E5E;
+  --color-vigoviaPrimary: #5730B5;
+  --color-vigoviaGradientStart: #6C54E6;
+  --color-vigoviaGradientEnd: #7DD3FC;
+}
